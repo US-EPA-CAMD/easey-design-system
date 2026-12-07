@@ -17,6 +17,9 @@ updates:
       storybook:
         patterns:
           - "*storybook*"
+      babel:
+        patterns:
+          - "*@babel*"
     ignore:
       # Ignore all versions of the '@types/node' dependency that are 25 or greater - keep this updated with future node upgrades
       - dependency-name: "@types/node"
