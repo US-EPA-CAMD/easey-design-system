@@ -40,3 +40,15 @@ updates:
         versions: [">=8.0.0"]
       - dependency-name: "@babel/preset-react"
         versions: [">=8.0.0"]
+      - dependency-name: "@storybook/addon-links"
+        versions: [">=11.0.0"]
+      - dependency-name: "@storybook/builder-vite"
+        versions: [">=11.0.0"]
+      - dependency-name: "@storybook/cli"
+        versions: [">=11.0.0"]
+      - dependency-name: "@storybook/react-vite"
+        versions: [">=11.0.0"]
+      - dependency-name: "@storybook/addon-docs"
+        versions: [">=11.0.0"]
+      - dependency-name: "storybook"
+        versions: [">=11.0.0"]
